@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+3:I[38284,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Header"]
+4:I[30054,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Hero"]
+5:I[74973,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"StatsBar"]
+6:I[72153,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"SignaturePizza"]
+7:I[88806,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"MenuGrid"]
+8:I[96684,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"GardenHuts"]
+9:I[77658,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"FullBar"]
+a:I[49183,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Gallery"]
+b:I[59991,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Testimonials"]
+c:I[42895,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"About"]
+d:I[60701,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"DietaryOptions"]
+e:I[15735,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Location"]
+f:I[70685,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Delivery"]
+10:I[58593,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"FAQ"]
+11:I[31782,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Catering"]
+12:I[68352,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"FinalCTA"]
+13:I[37622,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"Footer"]
+14:I[23825,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0n7xo~443oev6.js","/_next/static/chunks/0~8y5u2uai42t.js"],"BackToTop"]
+15:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+16:"$Sreact.suspense"
+2:T402,{"@context":"https://schema.org","@type":"Restaurant","name":"Ponnus Restaurant","description":"Multicuisine restaurant serving Indian, Tandoori, Lebanese, Italian, and Continental food. Famous for gigantic stuffed pizzas. Open 24 hours. Outdoor garden dining with thatched huts.","url":"https://ponnusrestaurant.com","telephone":"+256700677777","servesCuisine":["Indian","Tandoori","Lebanese","Italian","Continental","Burgers"],"priceRange":"$$","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"address":{"@type":"PostalAddress","streetAddress":"41D Zimwe Road","addressLocality":"Muyenga","addressRegion":"Kampala","addressCountry":"UG"},"geo":{"@type":"GeoCoordinates","latitude":0.305,"longitude":32.615},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"569","bestRating":"5"},"image":"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200"}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L3",null,{}],["$","main",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}]]}],["$","$L13",null,{}],["$","$L14",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0n7xo~443oev6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0~8y5u2uai42t.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"iVqcxTOmfaco_vy12AIgl"}
+17:null
